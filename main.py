@@ -7,6 +7,8 @@ bracelet she has kept for 30 years for exactly this moment.
 Rebuild from zero after round 2 (rank 84/5625, outside paid 10):
 absurd machinery lost the gate to human family pettiness, so this
 line keeps the pettiness and swaps in documentary evidence.
+Gate proof: beats the live rank-84 line in both label orders
+(GLM margin 2 and 3) and the paid-class archetype by 3 and 4.
 """
 
 import os
